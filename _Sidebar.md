@@ -1,7 +1,7 @@
-# Standards
+### [Standards](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Standards)
 
-## Class Comments
+### Design
 
-## Method Comments
+### Backlog
 
-## Variables
+### Deadlines
