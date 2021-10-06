@@ -6,11 +6,13 @@ Along with most typical standards, these are additional standards for unifying o
 
  ```java
   /*
-   * Name: <Class Name>
+   * <Class Name>
    *
-   * Description: <Why>
+   * <Description (What & Why)>
    *
-   * Related Classes: <Class Names:Relations>
+   * @author <author>
+   * @version <version>
+   * @since <date created>
    */
   ```
 
@@ -18,13 +20,14 @@ Along with most typical standards, these are additional standards for unifying o
 
   ```java
   /*
-   * Name: <Method/Function Name>
+   * <Method/Function Name>
    *
-   * Description: <Why>
+   * <Description (What & Why)>
    *
-   * Args: <Arg1:Type>, <Arg2:Type>
-   *
-   * Returns: <Return Type>
+   * @param {Type} <param name>
+   * @param {Type} <param name>
+   * 
+   * @return {Type} <return name>
    */
   ```
 
