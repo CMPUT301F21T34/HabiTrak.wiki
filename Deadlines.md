@@ -1,6 +1,4 @@
-# Deadlines
-
-### Project 2 Deadline (Oct 15, 4:00pm MST)
+## Project 2 Deadline (Oct 15, 4:00pm MST)
 ---
 
 
@@ -11,7 +9,7 @@
 3) OO Analyisis
 4) Tool Use
 
-### Project 3 Deadlines (Nov 5, 4:00pm MST)
+## Project 3 Deadlines (Nov 5, 4:00pm MST)
 ---
 
 
@@ -28,7 +26,7 @@
 9) Demo
 10) Tool Use
 
-### Project 4 Deadlines (Nov 29, 4:00pm MST)
+## Project 4 Deadlines (Nov 29, 4:00pm MST)
 ---
 
 
