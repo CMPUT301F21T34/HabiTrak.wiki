@@ -1,8 +1,7 @@
-# Standards
+Along with typical standards, these are the specific formats to follow to insure consistency
 
-Along with most typical standards, these are additional standards for unifying our code so all information that others need are presented clear and in a standard way
-
-### Class Comments
+# Comments
+## Class Comments
 
  ```java
   /*
@@ -16,7 +15,7 @@ Along with most typical standards, these are additional standards for unifying o
    */
   ```
 
-### Method Comments
+## Method Comments
 
   ```java
   /*
@@ -30,5 +29,3 @@ Along with most typical standards, these are additional standards for unifying o
    * @return {Type} <return name>
    */
   ```
-
-### Variables
