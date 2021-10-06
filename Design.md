@@ -1,5 +1,3 @@
-# Design
+# UML Design
 
-## UML Design
-
-## UI Desing
+# UI Desing
