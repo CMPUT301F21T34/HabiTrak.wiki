@@ -1,4 +1,8 @@
 ## Backlog
+<details>
+<summary>Backlog</summary>
+
+
 
 ### Attributes of Habits:
 
@@ -104,9 +108,16 @@ It is not specified for any form of actual secure login and privacy, just some U
 
     [Time: 3-5; Risk Level: Low-Med]
 
+</details>
 
 ## UML Design
 UML
 
-## UI Desing
+## UI Design
 User interface
+
+## Database Design
+<details>
+<summary>Database Design v1</summary>
+
+</details>
