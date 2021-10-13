@@ -1,6 +1,6 @@
 ## Backlog
 
-Attributes of Habits:
+### Attributes of Habits:
 
 **1.1)** Habits need a **title** (20 Chars long), **reason** (30 Chars long), and **start date** (Year Day Month)
     **[Time: 1; Risk Level: Low]**
@@ -26,7 +26,7 @@ Attributes of Habits:
     (perhaps a calendar with green days completed and red days missed over time
     **[Time: 2-5; Risk Level: Low-Med]**
 
-Attributes of Habit Events:
+### Attributes of Habit Events:
 
 2.1) Ability to **add a comment** for each day of each habit (20 Chars)
     **[Time: 3; Risk Level: Low]**
@@ -43,13 +43,13 @@ Attributes of Habit Events:
 **2.5)** Habit Event **edit** (ability to edit all attributes of habit event, **mark or un-mark completed**) & **delete**
     **[Time: 3; Risk Level: Med]**
 
-Attributes of User:
+### Attributes of User:
 
 **3.1)** Unique ID (Perhaps Generate a Unique ID with a hash of Email, and Password)
     It is not specified for any form of actual secure login and privacy, just some Unique ID but security _should_ be done
     **[Time: 5; Risk Level: High]**
 
-Attributes of Social:
+### Attributes of Social:
 
 **4.1)** **Ability to follow** (Another User)
     **[Time: 5; Risk Level: Med]**
@@ -60,7 +60,7 @@ Attributes of Social:
 4.3) **Ability to view habits of another you follow** (and habit events including streak) of one you are following
     **[Time: 3; Risk Level: Med]**
 
-Should Do:
+### Should Do:
 
 **5.1)** Security (Secure password storage with use of hashing and hash checking. Not plain text password comparison)
     **[Time: 8; Risk Level: Very High]**
@@ -74,7 +74,7 @@ Should Do:
 5.4) Account Recovery (lost password if implemented)
     **[Time: 5; Risk Level: High]**
 
-Could Do:
+### Could Do:
 
 6.1) Dark mode
     **[Time: 3-5; Risk Level: Low-Med]**
