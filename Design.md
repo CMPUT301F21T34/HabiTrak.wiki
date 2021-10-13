@@ -7,7 +7,8 @@
     [Time: 1; Risk Level: Low]
 
 1.2) Habits need to have a **days of the week selector** (Mon->Sun)
-    So you can choose every Monday, Weekends, All days, ect.
+
+So you can choose every Monday, Weekends, All days, ect.
 
     [Time: 5; Risk Level: Med]
 
@@ -28,8 +29,10 @@
     [Time: 2; Risk Level: Low]
 
 1.7) Each habit needs a **streak counter** 
-    (perhaps a score system +1 for each day followed -1 for each day not)
-    (perhaps a calendar with green days completed and red days missed over time
+
+(perhaps a score system +1 for each day followed -1 for each day not)
+
+(perhaps a calendar with green days completed and red days missed over time
 
     [Time: 2-5; Risk Level: Low-Med]
 
@@ -58,7 +61,8 @@
 ### Attributes of User:
 
 **3.1)** Unique ID (Perhaps Generate a Unique ID with a hash of Email, and Password)
-    It is not specified for any form of actual secure login and privacy, just some Unique ID but security _should_ be done
+
+It is not specified for any form of actual secure login and privacy, just some Unique ID but security _should_ be done
 
     [Time: 5; Risk Level: High]
 
