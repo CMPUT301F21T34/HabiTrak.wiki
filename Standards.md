@@ -4,7 +4,7 @@ Along with typical standards, these are the specific formats to follow to insure
 ## Class Comments
 
  ```java
-  /*
+  /**
    * <Class Name>
    *
    * <Description (What & Why)>
@@ -12,14 +12,17 @@ Along with typical standards, these are the specific formats to follow to insure
    * @author <author>
    * @version <version>
    * @since <date created>
+   * @see <related Classes>
    */
   ```
 
 ## Method Comments
 
   ```java
-  /*
+  /**
    * <Method/Function Name>
+   *
+   * @author <name>
    *
    * <Description (What & Why)>
    *
@@ -27,5 +30,7 @@ Along with typical standards, these are the specific formats to follow to insure
    * @param {Type} <param name>
    * 
    * @return {Type} <return name>
+   *
+   * @throw <Exceptions may throw>
    */
   ```
