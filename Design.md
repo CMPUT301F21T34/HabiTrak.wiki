@@ -119,5 +119,6 @@ User interface
 ## Database Design
 <details>
 <summary>Database Design v1</summary>
+![Database Design v1](https://github.com/CMPUT301F21T34/HabiTrak/blob/database/database/database%20design%20v1.png)
 
 </details>
