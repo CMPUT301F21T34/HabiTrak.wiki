@@ -2,33 +2,33 @@
 <details>
 <summary>Backlog</summary>
 
-
+A * denotes an objective for the halfway point.
 
 ### Attributes of Habits:
 
-**1.1)** Habits need a **title** (20 Chars long), **reason** (30 Chars long), and **start date** (Year Day Month)
+1.1)* Habits need a **title** (20 Chars long), **reason** (30 Chars long), and **start date** (Year Day Month)
 
     [Time: 1; Risk Level: Low]
 
-1.2) Habits need to have a **days of the week selector** (Mon->Sun)
+1.2)* Habits need to have a **days of the week selector** (Mon->Sun)
 
 So you can choose every Monday, Weekends, All days, ect.
 
     [Time: 5; Risk Level: Med]
 
-**1.3)** Habits need a **detailed view** (title, reason, date started, days)
+1.3)* Habits need a **detailed view** (title, reason, date started, days)
 
     [Time: 3; Risk Level: Low]
 
-**1.4)** Habits need a way to be **edited** (All fields) & a way to be **deleted**
+1.4)* Habits need a way to be **edited** (All fields) & a way to be **deleted**
 
     [Time: 3; Risk Level: Low]
 
-**1.5)** **Today view**, what habits to be done today (and order)
+1.5)* **Today view**, what habits to be done today (and order)
 
     [Time: 5; Risk Level: Med]
 
-**1.6)** **Habits view** (list of all habits)
+1.6)* **Habits view** (list of all habits)
 
     [Time: 2; Risk Level: Low]
 
@@ -42,7 +42,7 @@ So you can choose every Monday, Weekends, All days, ect.
 
 ### Attributes of Habit Events:
 
-2.1) Ability to **add a comment** for each day of each habit (20 Chars)
+2.1)* Ability to **add a comment** for each day of each habit (20 Chars)
 
     [Time: 3; Risk Level: Low]
 
@@ -50,21 +50,21 @@ So you can choose every Monday, Weekends, All days, ect.
 
     [Time: 5; Risk Level: Med]
 
-**2.3)** Ability to **add geo-location**
+2.3)* Ability to **add geo-location**
 
     [Time: 8; Risk Level: High]
 
-**2.4)** **Habit Event View** (of Habit Event details)
+2.4)* **Habit Event View** (of Habit Event details)
 
     [Time: 3; Risk Level: Low]
 
-**2.5)** Habit Event **edit** (ability to edit all attributes of habit event, **mark or un-mark completed**) & **delete**
+2.5)* Habit Event **edit** (ability to edit all attributes of habit event, **mark or un-mark completed**) & **delete**
 
     [Time: 3; Risk Level: Med]
 
 ### Attributes of User:
 
-**3.1)** Unique ID (Perhaps Generate a Unique ID with a hash of Email, and Password)
+3.1)* Unique ID (Perhaps Generate a Unique ID with a hash of Email, and Password)
 
 It is not specified for any form of actual secure login and privacy, just some Unique ID but security _should_ be done
 
@@ -72,7 +72,7 @@ It is not specified for any form of actual secure login and privacy, just some U
 
 ### Attributes of Social:
 
-**4.1)** **Ability to follow** (Another User)
+4.1) **Ability to follow** (Another User)
 
     [Time: 5; Risk Level: Med]
 
@@ -86,7 +86,7 @@ It is not specified for any form of actual secure login and privacy, just some U
 
 ### Should Do:
 
-**5.1)** Security (Secure password storage with use of hashing and hash checking. Not plain text password comparison)
+5.1)* Security (Secure password storage with use of hashing and hash checking. Not plain text password comparison)
 
     [Time: 8; Risk Level: Very High]
 
