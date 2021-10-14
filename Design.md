@@ -12,7 +12,7 @@ A * denotes an objective for the halfway point.
 
 1.2)* Habits need to have a **days of the week selector** (Mon->Sun)
 
-So you can choose every Monday, Weekends, All days, ect.
+So you can choose every Monday, Weekends, All days, etc.
 
     [Time: 5; Risk Level: Med]
 
@@ -34,7 +34,7 @@ So you can choose every Monday, Weekends, All days, ect.
 
 1.7) Each habit needs a **streak counter** 
 
-(perhaps a score system +1 for each day followed -1 for each day not)
+(perhaps a scoring system +1 for each day followed -1 for each day not)
 
 (perhaps a calendar with green days completed and red days missed over time
 
@@ -86,11 +86,11 @@ It is not specified for any form of actual secure login and privacy, just some U
 
 ### Should Do:
 
-5.1)* Security (Secure password storage with use of hashing and hash checking. Not plain text password comparison)
+5.1)* Security (Secure password storage with the use of hashing and hash checking. Not plain text password comparison)
 
     [Time: 8; Risk Level: Very High]
 
-5.2) Account Verification (Like verification email or google accounts to prevent spam sign ups)
+5.2) Account Verification (Like verification email or google accounts to prevent spam sign-ups)
 
     [Time: 5-8; Risk Level: High-Very High]
 
@@ -111,7 +111,12 @@ It is not specified for any form of actual secure login and privacy, just some U
 </details>
 
 ## UML Design
-UML
+<details>
+<summary> UML Diagram </summary>
+</details>
+<details>
+<summary> CRC Cards </summary>
+</details>
 
 ## UI Design
 User interface
