@@ -181,6 +181,9 @@ Find people to follow and view their activities.
 
 See the followed user's habits page.
 
+### Storyboard
+
+![storyboard](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/storyboard_v1.png)
 ## Database Design
 <details>
 <summary>Database Design v1</summary>
