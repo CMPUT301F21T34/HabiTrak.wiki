@@ -116,6 +116,9 @@ UML
 ## UI Design
 User interface
 
+Home Page of the App
+![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Home.png)
+
 ## Database Design
 <details>
 <summary>Database Design v1</summary>
