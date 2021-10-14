@@ -116,11 +116,11 @@ UML
 ## UI Design
 User interface
 
-Login Page of the App with the email id and password of the user
+### Login Page of the App with the email id and password of the user
 
 ![Login Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Login.png)
 
-Home Page of the App. 
+### Home Page of the App. 
 
 ![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Home.png)
 
