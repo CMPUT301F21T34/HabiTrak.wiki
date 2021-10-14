@@ -190,7 +190,9 @@ See the followed user's habits page.
 ![storyboard](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/storyboard_v1.png)
 
 </details>
+
 ## Database Design
+
 <details>
 <summary>Database Design v1</summary>
 
