@@ -181,9 +181,10 @@ Find people to follow and view their activities.
 ![User Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Social%20User%20Page.png)
 
 See the followed user's habits page.
-
+</details
 ### Storyboard
-
+<details>
+<summary>Storyboard</summary>
 ![storyboard](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/storyboard_v1.png)
 
 </details>
