@@ -116,6 +116,7 @@ It is not specified for any form of actual secure login and privacy, just some U
 </details>
 <details>
 <summary> CRC Cards </summary>
+![CRC]
 </details>
 
 ## UI Design
