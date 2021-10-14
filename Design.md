@@ -141,7 +141,7 @@ View or Edit the selected habit from the main page. There is also an option to d
 
 ### All Habits
 
-![View All Habits Activity](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Edit%20Habit.png)
+![View All Habits Activity](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/All%20Habits.png)
 
 View user's habits
 
