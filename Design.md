@@ -112,7 +112,7 @@ It is not specified for any form of actual secure login and privacy, just some U
 
 ## UML Design
 <details>
-<summary UML </summary>
+<summary>UML Diagram</summary>
 </details>
 
 <details>
