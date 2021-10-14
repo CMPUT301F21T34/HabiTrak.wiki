@@ -116,10 +116,15 @@ UML
 ## UI Design
 User interface
 
-Home Page of the App with the email id and password of the user
+Login Page of the App with the email id and password of the user
 
-![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Login.png)
+![Login Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Login.png)
 
+Home Page of the App. 
+
+![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Home.png)
+
+The Home Page shows today's tasks and the complete amount of every habit. The user can click the checkbox to go to the complete event fragment. Clicking the habit takes the user to edit/view the habit. The bottom nav bar takes the user to different activities. 
 ## Database Design
 <details>
 <summary>Database Design v1</summary>
