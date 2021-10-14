@@ -145,6 +145,42 @@ View or Edit the selected habit from the main page. There is also an option to d
 
 View user's habits
 
+### Habit Event Activity
+
+![Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Habit%20Events.png)
+
+A concatenated view of users' habit events. Does not show all the events but click on the habit shows all the events related to that habit.
+
+### All Habit events
+
+![All Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/See%20All%20Habit%20Events.png)
+
+List all the events related to that habit.
+
+### View/Edit Habit Event
+
+![View Habit Event](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Edit%20Habit%20Event.png)
+
+List all the details of the event
+
+### User Profile
+
+![User Profile](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/User%20Profile.png)
+
+Edit the user details. (Changes would be made with further revision)
+
+### Social Page
+
+![Social](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Social.png)
+
+Find people to follow and view their activities.
+
+### User Social Page
+
+![User Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Social%20User%20Page.png)
+
+See the followed user's habits page.
+
 ## Database Design
 <details>
 <summary>Database Design v1</summary>
