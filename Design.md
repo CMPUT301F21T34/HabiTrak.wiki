@@ -125,6 +125,12 @@ User interface
 ![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Home.png)
 
 The Home Page shows today's tasks and the complete amount of every habit. The user can click the checkbox to go to the complete event fragment. Clicking the habit takes the user to edit/view the habit. The bottom nav bar takes the user to different activities. 
+
+### Add Event and Add Habit Fragment
+
+![Add Event Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Add%20Event%20Fragment.png)
+![Add Habit Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Add%20Habit.png)
+
 ## Database Design
 <details>
 <summary>Database Design v1</summary>
