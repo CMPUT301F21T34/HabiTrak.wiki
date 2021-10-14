@@ -113,7 +113,9 @@ It is not specified for any form of actual secure login and privacy, just some U
 ## UML Design
 <details>
 <summary>CRC Cards</summary>
+
 ![CRC Cards](https://github.com/CMPUT301F21T34/HabiTrak/blob/UML_Design/assets/CRC_Cards.png)
+
 </details>
 
 ## UI Design
