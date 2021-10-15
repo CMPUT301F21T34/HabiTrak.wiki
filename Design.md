@@ -163,7 +163,7 @@ A concatenated view of users' habit events. Does not show all the events but cli
 
 ### All Habit events
 
-![All Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Habit%20Events.png)
+![All Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Specific%20Habit%20Event.png
 
 List all the events related to that habit.
 
