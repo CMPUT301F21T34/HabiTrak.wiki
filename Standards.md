@@ -7,9 +7,10 @@ Along with typical standards, these are the specific formats to follow to insure
   /**
    * <Class Name>
    *
+   * @author <author>
+   *
    * <Description (What & Why)>
    *
-   * @author <author>
    * @version <version>
    * @since <date created>
    * @see <related Classes>
