@@ -196,7 +196,7 @@ See the followed user's habits page.
 <details>
 <summary>Storyboard</summary>
 
-![storyboard](UI&StoryboardImgs/storyboard.png)
+![storyboard](https://github.com/CMPUT301F21T34/HabiTrak.wiki.git/UI&StoryboardImgs/storyboard.png)
 
 </details>
 
