@@ -196,7 +196,7 @@ See the followed user's habits page.
 <details>
 <summary>Storyboard</summary>
 
-![storyboard][[UI&StoryboardImgs/storyboard.png]]
+![storyboard](UI&StoryboardImgs/storyboard.png)
 
 </details>
 
