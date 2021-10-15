@@ -197,7 +197,7 @@ See the followed user's habits page.
 <summary>Storyboard</summary>
 
 ![storyboard](https://github.com/CMPUT301F21T34/HabiTrak.wiki.git/UI&StoryboardImgs/storyboard.png)
-![](C:\Users\kaade\Desktop\School\UofA\fall2021\cmput 301\assignments\project2\HabiTrak.wiki\UI&StoryboardImgs/storyboard.png)
+
 </details>
 
 ## Database Design
