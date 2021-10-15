@@ -196,8 +196,8 @@ See the followed user's habits page.
 <details>
 <summary>Storyboard</summary>
 
-![storyboard](https://github.com/CMPUT301F21T34/HabiTrak.wiki.git/UI&StoryboardImgs/storyboard.png)
-![](https://stock.wikimini.org/w/images/9/95/Gnome-stock_person-avatar-profile.png)
+![storyboard](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/storyboard.png)
+
 </details>
 
 ## Database Design
