@@ -138,8 +138,8 @@ The Home Page shows today's tasks and the complete amount of every habit. The us
 
 ### Add Event and Add Habit Fragment
 
-![Add Event Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Add%20Event%20Fragment.png)
-![Add Habit Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Add%20Habit.png)
+![Add Event Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Complete%20Event%20Fragment.png)
+![Add Habit Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Add%20Habit%20Fragment.png)
 
 Complete event by clicking the checkbox and this fragment open up. Clicking the floating button icon opens the add habit fragment.
 
