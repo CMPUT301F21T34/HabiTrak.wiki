@@ -118,7 +118,7 @@ It is not specified for any form of actual secure login and privacy, just some U
 <details>
 <summary>CRC Cards</summary>
 
-![CRC Cards](https://github.com/CMPUT301F21T34/HabiTrak/blob/UML_Design/assets/CRC_Cards.png)
+![CRC Cards](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/CRC_Cards.png)
 
 </details>
 
@@ -128,66 +128,66 @@ User interface
 <summary>UI</summary
 ### Login Page of the App with the email id and password of the user
 
-![Login Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Login.png)
+![Login Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Login.png)
 
 ### Home Page of the App. 
 
-![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Home.png)
+![Home Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Home.png)
 
 The Home Page shows today's tasks and the complete amount of every habit. The user can click the checkbox to go to the complete event fragment. Clicking the habit takes the user to edit/view the habit. The bottom nav bar takes the user to different activities. 
 
 ### Add Event and Add Habit Fragment
 
-![Add Event Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Complete%20Event%20Fragment.png)
-![Add Habit Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Add%20Habit%20Fragment.png)
+![Add Event Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Complete%20Event%20Fragment.png)
+![Add Habit Fragment](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Add%20Habit%20Fragment.png)
 
 Complete event by clicking the checkbox and this fragment open up. Clicking the floating button icon opens the add habit fragment.
 
 ### View/Edit Activity
 
-![View/Edit Activity](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Edit%20Habit.png)
+![View/Edit Activity](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Edit%20Habit.png)
 
 View or Edit the selected habit from the main page. There is also an option to delete the habit.
 
 ### All Habits
 
-![View All Habits Activity](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/All%20Habits-4.png)
+![View All Habits Activity](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/All%20Habits-4.png)
 
 View user's habits
 
 ### Habit Event Activity
 
-![Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Habit%20Events.png)
+![Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Habit%20Events.png)
 
 A concatenated view of users' habit events. Does not show all the events but click on the habit shows all the events related to that habit.
 
 ### All Habit events
 
-![All Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Specific%20Habit%20Event.png)
+![All Habit Events](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Specific%20Habit%20Event.png)
 
 List all the events related to that habit.
 
 ### View/Edit Habit Event
 
-![View Habit Event](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Edit%20Habit%20Event.png)
+![View Habit Event](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Edit%20Habit%20Event.png)
 
 List all the details of the event
 
 ### User Profile
 
-![User Profile](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/User%20Profile.png)
+![User Profile](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/User%20Profile.png)
 
 Edit the user details. (Changes would be made with further revision)
 
 ### Social Page
 
-![Social](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Social.png)
+![Social](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Social.png)
 
 Find people to follow and view their activities.
 
 ### User Social Page
 
-![User Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/Social%20User%20Page.png)
+![User Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Social%20User%20Page.png)
 
 See the followed user's habits page.
 </details>
@@ -196,7 +196,7 @@ See the followed user's habits page.
 <details>
 <summary>Storyboard</summary>
 
-![storyboard](https://github.com/CMPUT301F21T34/HabiTrak/blob/UI_Design/assets/storyboard.png)
+![storyboard](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/storyboard.png)
 
 </details>
 
@@ -205,6 +205,6 @@ See the followed user's habits page.
 <details>
 <summary>Database Design v1</summary>
 
-![Database Design v1](https://github.com/CMPUT301F21T34/HabiTrak/blob/database/database/database%20design%20v1.png)
+![Database Design v1](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/database%20design%20v1.png)
 
 </details>
