@@ -113,7 +113,7 @@ It is not specified for any form of actual secure login and privacy, just some U
 ## UML Design
 <details>
 <summary>UML Diagram</summary>
-![](https://raw.githubusercontent.com/CMPUT301F21T34/HabiTrak/documents/assets/UML.jpg)
+![UML](https://raw.githubusercontent.com/CMPUT301F21T34/HabiTrak/documents/assets/UML.jpg)
 </details>
 
 <details>
