@@ -7,6 +7,6 @@ Backlog, UML, and UI
 ## [Documentation](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Documentation)
 Documentation for all Classes, Functions, Enums, Ect.
 
-## [Deadlines](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Deadlines)
-Deadlines to meet
+## [Sprint Reviews](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Deadlines)
+Meeting Minutes for the weekly reviews
 
