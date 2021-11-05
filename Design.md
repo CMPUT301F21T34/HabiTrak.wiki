@@ -129,7 +129,8 @@ It is not specified for any form of actual secure login and privacy, just some U
 User interface
 <details>
 <summary>UI</summary>
-<h3> *Some UI Pages are yet to be created </h3>
+<h3> <i>*Some UI Pages are yet to be created </i></h3>
+
 ### Login Page of the App with the email id and password of the user
 <p float="left">
 <img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Login.png" alt="login" width="360px" height="640px"/>
