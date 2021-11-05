@@ -9,7 +9,7 @@ We discussed what final things needed to be completed for project part 3 and rel
 
 <code>pwadhwa</code>/<code>kaaden</code>: Social tab (SocialActivity) has sub-tabs Followers, Following, Requests, and Search (Fragments) where user profiles can be displayed; we are ready to begin work implementing the logic behind following/unfollowing/accepting requests, etc as well as search functions. For the project deadline, we will update the wiki UI design and storyboard. pwadhwa also finished the sign up page and linked it to the database
 
-<code>rajabi</code>/<code>dkryzano</code>: profile UI completed, and much of the work we had to do had to be completed first for the other teams. dkryzano continued to work on backend suggestions and rajabi touched up on the UI with suggestions from others. while dkryzano did more backend, rajabi looked through the Javadoc comments to make sure all functions and classes had one and wrote the intent testing for this part. dkryzano wrote the parcelable testing.
+<code>rajabi</code>/<code>dkryzano</code>: profile UI completed, and much of the work we had to do had to be completed first for the other teams. dkryzano continued to work on backend suggestions. He also handled Merge of feature-profile into feature-social, Finished general implementation of recycler-view branch including creating a class HabitRecycler for handling, merged recycler-view into feature-social. Rajabi touched up on the UI with suggestions from others.Rajabi also looked through the Javadoc comments to make sure all functions and classes had one and wrote the intent testing for this part. dkryzano wrote the parcelable testing.
 
 ## Wednesday, October 27th, 2021
 
@@ -19,7 +19,7 @@ We discussed what had been done till now and also discussed how we are going to 
 
 <code>pwadhwa</code>/<code>kaaden</code>: They have successfully created the login page and the bottom navigation bar with the habits begin displayed. They have decided to change the list View implementation of the habits list into a recycler View as it suits the new requirements to reorder the habits. They also have started working on the UI for the Social tab. Also added an add habit activity which added a new habit to the database.
 
-<code>rajabi</code>/<code>dkryzano</code>: dkryzano continued to work on the backend, taking feedback from the other teams and implementing it to suit their needs. rajabi worked on creating the profile fragment UI to match any screen, as well as functionality for the profile UI buttons.
+<code>rajabi</code>/<code>dkryzano</code>: dkryzano continued to work on the backend, taking feedback from the other teams and implementing it to suit their needs. He also implemented HabitList for holding the Habits which extends ArrayList<Habit> with additional functionality for modifing Habits index attribute/ Added index attribute to Habit. rajabi worked on creating the profile fragment UI to match any screen, as well as functionality for the profile UI buttons. 
 
 ## Wednesday, October 20th, 2021
 
