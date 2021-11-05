@@ -1,45 +1,38 @@
-## Project 2 Deadline (Oct 15, 4:00pm MST)
+
+# Project 3 Deadlines (Nov 5, 4:00pm MST)
 ---
 
+## Sprint Review
 
-**Deliverables**
+[Sprint Reviews](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Part-3-Sprint-Reviews) detailing what we plan to work on at each meeting.
 
-1) Product Backlog
-2) UI Mockup & Storyboard
-3) OO Analyisis
-4) Tool Use
+## UML Diagram
 
-## Project 3 Deadlines (Nov 5, 4:00pm MST)
+[UML](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design#uml-design) showing how the user interacts with the app
+
+## Product Backlog
+
+[Product Backlog](https://github.com/CMPUT301F21T34/HabiTrak/projects/4) showing our progress with the app
+
+## User Interface Mockup
+
+[UI Mockups](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design#ui-design) for our app
+
+# Project 4 Deadlines (Nov 29, 4:00pm MST)
 ---
 
-
-**Deliverables**
-
-1) Address Feedback
-2) Prototype Code
-3) Code Docs (Wiki Pages to be created)
-4) Test Cases
-5) OO Design
-6) Product Backlog
-7) UI Mockup & Storyboard
-8) Sprit Planning & Reviews (Wiki Page to be created)
-9) Demo
-10) Tool Use
-
-## Project 4 Deadlines (Nov 29, 4:00pm MST)
----
+## Sprint Review
 
 
-**Deliverables**
+## UML Diagram
 
-1) Address Feedback
-2) Prototype Code
-3) Code Docs (Wiki Pages to be created)
-4) Test Cases
-5) OO Design
-6) Product Backlog
-7) UI Mockup & Storyboard
-8) Sprit Planning & Reviews (Wiki Page to be created)
-9) Demo
-10) Tool Use
+
+## Product Backlog
+
+
+## User Interface Mockup
+
+
+
+
 
