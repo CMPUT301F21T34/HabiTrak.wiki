@@ -21,4 +21,6 @@ We discussed what had been done till now and also discussed how we are going to 
 
 We discussed how we want to distribute our workload in our group and what story points to complete first. We decided to prioritize building the backend first i.e the database and connecting it to firestore and also add some UI elements.  
 
+<code>ddvu</code>/<code>fattah</code>: They worked on building the CRC cards in part 2. So they are now building the database manager class and connecting it to the firestore. They are going to work on setting up the firestore database and connecting it with the app. They are also going to work on retrieving the attributes related to a user such as a username,bio,password. They are going to implement methods to push, retrieve and update the follower/following list , block/blocked by lists , follow req / follow requested lists. They are also going to implement database functionalities to validate,create,and delete a user
+
 <code>pwadhwa</code>/<code>kaaden</code>: They worked on the building the UI mockups in part 2. They have started to implement the Activities and Fragments for the app starting with the login page and the Base Activity with holds the bottom navigation bar. They decided to use the Materials Library for building the UI
