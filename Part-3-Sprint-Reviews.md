@@ -9,6 +9,8 @@ We discussed what final things needed to be completed for project part 3 and rel
 
 <code>pwadhwa</code>/<code>kaaden</code>: kaaden/pwadhwa: Social tab (SocialActivity) has sub-tabs Followers, Following, Requests, and Search (Fragments) where user profiles can be displayed; we are ready to begin work implementing the logic behind following/unfollowing/accepting requests, etc as well as search functions. For the project deadline, we will update the wiki UI design and storyboard.
 
+<code>rajabi</code>/<code>dkryzano</code>: profile UI completed, and much of the work we had to do had to be completed first for the other teams. dkryzano continued to work on backend suggestions and rajabi touched up on the UI with suggestions from others. while dkryzano did more backend, rajabi looked through the Javadoc comments to make sure all functions and classes had one and wrote the intent testing for this part. dkryzano wrote the parcelable testing.
+
 ## Wednesday, October 27th, 2021
 
 We discussed what had been done till now and also discussed how we are going to incorporate the new requirements in our app. Each sub-group discussed how they are going to go forward with their work.
