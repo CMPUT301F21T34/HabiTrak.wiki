@@ -17,6 +17,8 @@ We discussed what had been done till now and also discussed how we are going to 
 
 <code>pwadhwa</code>/<code>kaaden</code>: They have successfully created the login page and the bottom navigation bar with the habits begin displayed. They have decided to change the list View implementation of the habits list into a recycler View as it suits the new requirements to reorder the habits. They also have started working on the UI for the Social tab. Also added an add habit activity which added a new habit to the database.
 
+<code>rajabi</code>/<code>dkryzano</code>: dkryzano continued to work on the backend, taking feedback from the other teams and implementing it to suit their needs. rajabi worked on creating the profile fragment UI to match any screen, as well as functionality for the profile UI buttons.
+
 ## Wednesday, October 20th, 2021
 
 We discussed how we want to distribute our workload in our group and what story points to complete first. We decided to prioritize building the backend first i.e the database and connecting it to firestore and also add some UI elements.  
