@@ -20,8 +20,8 @@
 
 # Project 4 Deadlines (Nov 29, 4:00pm MST)
 ---
-
 ## Sprint Review
+[Sprint Review](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Part-4-Sprint-Reviews) detailing what we plan to work on at each meeting.
 
 
 ## UML Diagram
