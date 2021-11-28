@@ -1,3 +1,18 @@
+## Wednesday, November 24th, 2021
+
+This was our last meeting before the submission deadline. Our TA gave checked on us about our progress and gave us some tips about the presentation. We were almost complete with all the user stories except for implementing some social features. We talked about what things were left and how was going to work on them.
+
+<code>dkryzano</code>: He connected the app to the firebase by adding the add to database function to firebase. He also worked on Habit Streak and created the required classes for that. He also did general updating of the codebase.
+
+<code>pwadhwa</code>: He worked on the Habit Streak UI and implemented it everywhere where the UI was needed. He also worked on the social features with <code>kaaden</code>. He also did some general refactoring and updated to the UI, made changes to the color palette and the overall look of the app.
+
+<code>kaaden</code>: He worked on implementing the button in the social fragment. He also made all the social fragments into one general social tab fragment. He also implemented the refresh function for social fragments. 
+
+<code>rajabi</code>: He worked on intent testing in the last sprint. 
+
+<code>ddvu</code>: He worked on general testing of the base classes and overall updating the codebase.
+
+
 ## Wednesday, November 17th, 2021
 
 
