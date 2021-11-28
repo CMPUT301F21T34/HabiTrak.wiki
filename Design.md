@@ -133,7 +133,7 @@ User interface
 ### Login Page of the App with the email id and password of the user
 <p float="left">
 <img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Login.png" alt="login" width="360px" height="760px"/>
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Login%20Dark.png" alt="login dark" width="360px" height="760px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Login_Dark.png" alt="login dark" width="360px" height="760px"/>
 </p>
 
 ### Sign Up Page
@@ -142,6 +142,7 @@ User interface
 ### Home Page of the App. 
 
 <img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Home.png" alt="home" width="360px" height="760px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Home_Dark.png" alt="home" width="360px" height="760px"/>
 
 The Home Page shows today's tasks and the complete amount of every habit. Clicking the habit takes the user to edit/view the habit. The bottom nav bar takes the user to different activities. 
 
