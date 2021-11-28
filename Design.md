@@ -146,7 +146,7 @@ User interface
 
 The Home Page shows today's tasks and the complete amount of every habit. Clicking the habit takes the user to edit/view the habit. The bottom nav bar takes the user to different activities. 
 
-### Add Event and Add Habit Fragment
+### Add Event and Add Habit Activity
 
 <p float="left">
 <img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Add_Event.png" alt="home" width="360px" height="760px"/>
