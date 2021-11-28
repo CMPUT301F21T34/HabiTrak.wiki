@@ -211,6 +211,12 @@ Find people to follow and view their activities.
 
 See the followed user's habits page.
 
+### User Social Habit
+
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social_Habit.png" alt="social_habit" width="360px" height="760px"/>
+
+See a particular habit of the following user
+
 ### Forgot Password
 
 <img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Forgot.png" alt="home" width="360px" height="760px"/>
