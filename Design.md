@@ -132,72 +132,73 @@ User interface
 
 ### Login Page of the App with the email id and password of the user
 <p float="left">
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Login.jpg" alt="login" width="360px" height="780px"/>
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Login%20Dark.png" alt="login dark" width="360px" height="640px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Login.png" alt="login" width="360px" height="760px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Login%20Dark.png" alt="login dark" width="360px" height="760px"/>
 </p>
 
 ### Sign Up Page
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Signup.jpg" alt="login" width="360px" height="780px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Signup.png" alt="login" width="360px" height="760px"/>
 
 ### Home Page of the App. 
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Today%20Habits.jpg" alt="home" width="360px" height="780px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Home.png" alt="home" width="360px" height="760px"/>
 
 The Home Page shows today's tasks and the complete amount of every habit. Clicking the habit takes the user to edit/view the habit. The bottom nav bar takes the user to different activities. 
 
 ### Add Event and Add Habit Fragment
 
 <p float="left">
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/tree/documents/assets/ui#:~:text=Complete%20Event%20Fragment.jpg" alt="home" width="360px" height="780px"/>
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Add%20Habits%20Fragment.png" alt="home" width="360px" height="640px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Add_Event.png" alt="home" width="360px" height="760px"/>
+
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Add_Habit.png" alt="home" width="360px" height="760px"/>
 </p>
 
 Complete event by clicking the checkbox and this fragment open up. Clicking the button on the action bar opens the add habit fragment.
 
 ### View/Edit Activity
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Edit%20Habit.jpg" alt="home" width="360px" height="780px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/View_Habit.png" alt="home" width="360px" height="760px"/>
 
 View or Edit the selected habit from the main page. There is also an option to delete the habit.
 
 ### All Habits
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/All%20Habits-4.jpg" alt="home" width="360px" height="780px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/All_Habits.png" alt="home" width="360px" height="760px"/>
 
 View all the habits
 
-### Habit Event Activity
+### Events
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Specific%20Habit%20Event.jpg" alt="home" width="360px" height="640px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Events.png" alt="home" width="360px" height="760px"/>
 
-A concatenated view of users' habit events. Does not show all the events but clicking on the habit shows all the events related to that habit.
+Click on a Habit to open a list of events related to that Habit
 
-### All Habit events
+### Habit Event List
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Specific%20Habit%20Event.png" alt="home" width="360px" height="640px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/View%20Event_List.png" alt="home" width="360px" height="760px"/>
 
 List all the events related to that habit.
 
 ### View/Edit Habit Event
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Edit%20Habit%20Event.png" alt="home" width="360px" height="640px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/View_Event.png" alt="home" width="360px" height="760px"/>
 
 
 List all the details of the event
 
 ### User Profile
 
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/tree/documents/assets/ui#:~:text=7%20minutes%20ago-,Profile.jpg,-update%20ui%20files" alt="home" width="360px" height="780px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Profile.png" alt="profile" width="360px" height="760px"/>
 
-Edit the user details. (Changes would be made with further revision)
+Edit the user details.
 
 ### Social Page
 
 <p float="left">
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social%20Followers.jpg" alt="home" width="360px" height="780px"/>
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Social%20Following.png" alt="home" width="360px" height="780px"/>
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Social%20Requets.png" alt="home" width="360px" height="780px"/>
-<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Social%20Search.png" alt="home" width="360px" height="780px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social_Followers.png" alt="home" width="360px" height="760px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social_Following.png" alt="home" width="360px" height="760px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social_Requests.png" alt="home" width="360px" height="760px"/>
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social_Search.png" alt="home" width="360px" height="760px"/>
 </p>
 
 
@@ -205,9 +206,15 @@ Find people to follow and view their activities.
 
 ### User Social Page
 
-![User Page](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/Social%20User%20Page.png)
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Social_Profile.png" alt="home" width="360px" height="760px"/>
 
 See the followed user's habits page.
+
+### Forgot Password
+
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Forgot.png" alt="home" width="360px" height="760px"/>
+
+
 </details>
 
 ## Storyboard
