@@ -26,12 +26,15 @@
 
 ## UML Diagram
 
+[UML](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design#uml-design) showing how the user interacts with the app
 
 ## Product Backlog
 
+[Product Backlog](https://github.com/CMPUT301F21T34/HabiTrak/projects/4) showing our progress with the app
 
 ## User Interface Mockup
 
+[UI Mockups](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design#ui-design) for our app
 
 
 
