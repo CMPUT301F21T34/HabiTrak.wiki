@@ -239,4 +239,8 @@ See a particular habit of the following user
 
 ![Database Design v1](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/database%20design%20v1.png)
 
+<summary>Database Design v2</summary>
+
+![Database Design v1](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/database%20design%20v1.png)
+
 </details>
