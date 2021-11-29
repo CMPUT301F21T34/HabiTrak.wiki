@@ -56,3 +56,7 @@ Information about the user stories, UI, UML Diagrams, CRC Cards, and the databas
 # [Sprint Reviews and Deliverables](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Deadlines)
 Meeting Minutes for the weekly reviews.
 
+# Note
+
+All test files are included in /androidTest because the entity classes implement interface Utilities that have an instance of FirebaseFireStore, which requires Android instrumentation to build properly.
+
