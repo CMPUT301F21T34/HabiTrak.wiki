@@ -4,7 +4,7 @@ Group Project for Fall 2021 at University of Alberta
 
 # Details
 
-The goal of this project is to create a habit tracking app that also has social features like following other users and viewing their public habits.
+The goal of this project is to create a habit tracking app that also has social features like following other users and viewing their public habits. Currently, the user can add a habit to their list which has a title and a reason. The user then can add an event to that habit with a comment, location, and a picture. The user can also edit both the habit and the habit event. We also implement some social features to follow other users and view their public habits. Each habit has a streak to tell the user how they are performing their habit. 
 
 
 
