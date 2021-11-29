@@ -242,8 +242,8 @@ See a particular habit of the following user
 </details>
 
 <details>
-<summary>Database Design v.final</summary>
+<summary>Database Design vfinal</summary>
 
-![Database Design v1](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/database%20design%20v1.png)
+![Database Design vfinal](https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/database%20design%20v.final.png)
 
 </details>
