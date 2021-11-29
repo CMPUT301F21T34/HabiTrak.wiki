@@ -11,14 +11,14 @@ This was our last meeting before the submission deadline. Our TA gave checked on
 <code>rajabi</code>: He worked on intent testing in the last sprint. 
 
 <code>ddvu</code>: He worked on general testing of the base classes and overall updating the codebase.
-
+<code>fattah</code>: He worked on intent testing and unit testing in the last sprint.
 
 ## Wednesday, November 17th, 2021
 
 
 We had our demo of project part 3 with our TA. He gave us a few pointers on how to present the app on the final day and asked about how many features are left. We had our regular meeting with the group. We decided to finish completing all the features by November 23rd to work on bugs and small fixes and prepare for the presentation.
 
-<code>ddvu</code>/<code>fattah</code>/<code>rajabi</code>: They had implemented much of the habit events and are continuing to finish that part.
+<code>ddvu</code>/<code>fattah</code>/<code>rajabi</code>: They had implemented much of the habit events (implemented the functionalities of taking photo with the camera and the functionality of taking a photo from the gallery in the add habit part. They also worked on displaying the habit events in the events tab in the app)  and are continuing to finish that part(They need to implement the geolocation and the edit habit event activity).
 
 <code>pwadhwa</code>/<code>kaaden</code>: They are going to complete the implementation of social features by the deadline. Most of it is completed they only have to implement the listener function and connect the database to social.
 
