@@ -1,6 +1,6 @@
 ## habiTrak
 
-Group Project for Fall 2021 at University of Alberta# ## # 
+Group Project for Fall 2021 at University of Alberta
 
 ## Details
 
