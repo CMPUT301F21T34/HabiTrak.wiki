@@ -36,6 +36,8 @@
 
 [UI Mockups](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design#ui-design) for our app
 
+## Database Design
 
+[Database Design](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design#ui-design) for firestore cloud
 
 
