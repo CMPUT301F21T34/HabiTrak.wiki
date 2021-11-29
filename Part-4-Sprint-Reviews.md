@@ -13,6 +13,7 @@ This was our last meeting before the submission deadline. Our TA gave checked on
 <code>ddvu</code>: He worked on general testing of the base classes and overall updating the codebase.
 
 <code>fattah</code>: He worked on intent testing and unit testing in the last sprint.
+
 <code>ddvu</code>/<code>fattah</code>/<code>rajabi</code>: They also implemented the geolocation of the habit event and the view edit habit event activities.
 
 ## Wednesday, November 17th, 2021
