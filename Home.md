@@ -1,14 +1,14 @@
-## habiTrak
+# habiTrak
 
 Group Project for Fall 2021 at University of Alberta
 
-## Details
+# Details
 
 The goal of this project is to create a habit tracking app that also has social features like following other users and viewing their public habits.
 
 
 
-## Contributors
+# Contributors
 
 <table>
 <tr>
@@ -23,19 +23,36 @@ The goal of this project is to create a habit tracking app that also has social 
   <td align="center"><a href="https://github.com/shellbertt"><img src="https://avatars.githubusercontent.com/u/25762930?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Kaaden</b></sub></a><br /><a href="https://github.com/CMPUT301F21T34/HabiTrak/commits?author=shellbertt" title="Code">💻</a></td>
   
   <td align="center"><a href="https://github.com/rajabi9511"><img src="https://avatars.githubusercontent.com/u/91639650?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Aron</b></sub></a><br /><a href="https://github.com/CMPUT301F21T34/HabiTrak/commits?author=rajabi9511" title="Code">💻</a></td>
-  
+ 
   
 </tr>
 </table>
 
+# Features of the App
 
-## [Standards](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Standards)
+## Add a Habit
+
+Users can add a habit with a title and a reason. They also have an option to select what day to start that habit and what days it is visible.
+
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Add_Habit.png" width="360px" height="760px"/>
+
+## Add a Habit Event 
+
+Users can add an event for a particular habit. They have the option to write a comment, add a location, and upload a picture for that particular event.
+
+<img src="https://github.com/CMPUT301F21T34/HabiTrak/blob/documents/assets/ui/Add_Event.png" width="360px" height="760px"/>
+
+
+
+
+
+# [Standards](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Standards)
 Info on specific standards to be used (comments)
 
-## [Design](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design)
+# [Design](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Design)
 Information about the user stories, UI, UML Diagrams, CRC Cards, and the database design.
 
 
-## [Sprint Reviews and Deliverables](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Deadlines)
+# [Sprint Reviews and Deliverables](https://github.com/CMPUT301F21T34/HabiTrak/wiki/Deadlines)
 Meeting Minutes for the weekly reviews.
 
